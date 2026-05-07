@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benefits Perks Program — Comprehensive Business Benefits for Small Teams</title>
+<meta name="description" content="Affordable comprehensive benefits program for small businesses and associations. Legal plan, telehealth, identity protection, and more for $39.95/month.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+  :root {
+    --blue-dark: #1e3a8a;
+    --blue: #2563eb;
+    --blue-light: #3b82f6;
+    --green: #059669;
+    --green-light: #10b981;
+    --orange: #ea580c;
+    --gray-900: #111827;
+    --gray-800: #1f2937;
+    --gray-700: #374151;
+    --gray-100: #f3f4f6;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: var(--gray-900);
+    background: var(--white);
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+    color: var(--white);
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.1;
+  }
+
+  .header .tagline {
+    font-size: 24px;
+    font-weight: 500;
+    opacity: 0.95;
+    margin-bottom: 10px;
+  }
+
+  .header .sub {
+    font-size: 18px;
+    opacity: 0.85;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  .intro {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .intro h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--blue-dark);
+    margin-bottom: 20px;
+  }
+
+  .intro p {
+    font-size: 20px;
+    color: var(--gray-700);
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .card {
+    background: var(--white);
+    border: 2px solid var(--gray-100);
+    border-radius: 12px;
+    padding: 40px 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(37,99,235,0.15);
+    border-color: var(--blue-light);
+  }
+
+  .card-icon {
+    font-size: 56px;
+    margin-bottom: 20px;
+  }
+
+  .card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--blue-dark);
+    margin-bottom: 12px;
+  }
+
+  .card p {
+    font-size: 16px;
+    color: var(--gray-700);
+    margin-bottom: 20px;
+  }
+
+  .card .btn {
+    display: inline-block;
+    background: var(--blue);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease;
+  }
+
+  .card .btn:hover {
+    background: var(--blue-light);
+  }
+
+  .value-prop {
+    background: var(--gray-100);
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .value-prop h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--blue-dark);
+    margin-bottom: 30px;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .benefit-item {
+    background: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+    border-left: 4px solid var(--green);
+  }
+
+  .benefit-item h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--blue-dark);
+    margin-bottom: 8px;
+  }
+
+  .benefit-item p {
+    font-size: 15px;
+    color: var(--gray-700);
+  }
+
+  .cta-section {
+    background: linear-gradient(135deg, var(--blue), var(--blue-light));
+    color: var(--white);
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .cta-section h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+  }
+
+  .cta-section p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    opacity: 0.95;
+  }
+
+  .cta-section .btn-large {
+    display: inline-block;
+    background: var(--white);
+    color: var(--blue);
+    padding: 18px 48px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .cta-section .btn-large:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
+
+  .footer {
+    background: var(--gray-900);
+    color: var(--white);
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .footer p {
+    font-size: 14px;
+    opacity: 0.7;
+  }
+
+  @media (max-width: 768px) {
+    .header h1 { font-size: 36px; }
+    .header .tagline { font-size: 20px; }
+    .intro h2 { font-size: 28px; }
+    .value-prop h2 { font-size: 28px; }
+    .cta-section h2 { font-size: 32px; }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Benefits Perks Program</h1>
+  <div class="tagline">Comprehensive Business Benefits for Small Teams</div>
+  <div class="sub">Legal Protection · Telehealth · Identity Security · And More</div>
+</div>
+
+<div class="container">
+  
+  <div class="intro">
+    <h2>Affordable Benefits Your Team Actually Wants</h2>
+    <p>Give your employees real value without the enterprise price tag. Our comprehensive benefits program delivers legal protection, healthcare access, and financial security for just $39.95 per month.</p>
+  </div>
+
+  <div class="cards">
+    
+    <div class="card">
+      <div class="card-icon">🏢</div>
+      <h3>For Small Businesses</h3>
+      <p>Attract and retain great employees with benefits that matter — without the complexity or cost of traditional insurance.</p>
+      <a href="business.html" class="btn">Learn More</a>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <h3>For Associations</h3>
+      <p>Offer your members valuable benefits while generating recurring revenue for your organization.</p>
+      <a href="associations.html" class="btn">Learn More</a>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h3>See the Value</h3>
+      <p>Compare our benefits package to standalone services and see the savings instantly.</p>
+      <a href="comparison.html" class="btn">View Comparison</a>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="value-prop">
+  <h2>What's Included for $39.95/Month</h2>
+  <div class="benefits-grid">
+    
+    <div class="benefit-item">
+      <h4>⚖️ Business Legal Plan</h4>
+      <p>Attorney consultations, document review, discounted hourly rates</p>
+    </div>
+
+    <div class="benefit-item">
+      <h4>🏥 24/7 Telehealth Access</h4>
+      <p>Unlimited doctor visits for whole family</p>
+    </div>
+
+    <div class="benefit-item">
+      <h4>🔒 Identity Theft Protection</h4>
+      <p>Monitoring, alerts, and restoration services</p>
+    </div>
+
+    <div class="benefit-item">
+      <h4>📱 Cell Phone Protection</h4>
+      <p>Coverage for damage, loss, and theft</p>
+    </div>
+
+    <div class="benefit-item">
+      <h4>🛡️ Dark Web Monitoring</h4>
+      <p>Continuous scanning for compromised data</p>
+    </div>
+
+    <div class="benefit-item">
+      <h4>💊 Prescription Savings</h4>
+      <p>Discounts at 66,000+ pharmacies</p>
+    </div>
+
+  </div>
+</div>
+
+<div class="cta-section">
+  <h2>Ready to Offer Better Benefits?</h2>
+  <p>Let's talk about how the Benefits Perks Program can work for your business or association.</p>
+  <a href="mailto:ken@telehealthperks.com" class="btn-large">Get Started Today</a>
+</div>
+
+<div class="footer">
+  <p>© 2026 Benefits Perks Program · Powered by Allutional</p>
+</div>
+
+</body>
+</html>
