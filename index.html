@@ -3,21 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Benefits Perks Program — Comprehensive Business Benefits for Small Teams</title>
-<meta name="description" content="Affordable comprehensive benefits program for small businesses and associations. Legal plan, telehealth, identity protection, and more for $39.95/month.">
+<title>Turn Employee Benefits Into Your Competitive Advantage — Benefits Perks Program</title>
+<meta name="description" content="Stop losing employees to bigger companies. Offer benefits that rival Fortune 500 programs for $39.95/month per employee.">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
   :root {
-    --blue-dark: #1e3a8a;
-    --blue: #2563eb;
-    --blue-light: #3b82f6;
-    --green: #059669;
-    --green-light: #10b981;
-    --orange: #ea580c;
+    --blue-dark: #0f172a;
+    --blue: #1e3a8a;
+    --blue-bright: #3b82f6;
+    --gold: #f59e0b;
+    --gold-light: #fbbf24;
+    --red: #dc2626;
     --gray-900: #111827;
-    --gray-800: #1f2937;
-    --gray-700: #374151;
     --gray-100: #f3f4f6;
     --white: #ffffff;
   }
@@ -31,186 +29,294 @@
     background: var(--white);
   }
 
-  .header {
-    background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+  .hero {
+    background: linear-gradient(180deg, var(--blue-dark) 0%, #1e293b 100%);
     color: var(--white);
-    padding: 60px 20px;
+    padding: 80px 20px 100px;
     text-align: center;
+    position: relative;
+    overflow: hidden;
   }
 
-  .header h1 {
-    font-size: 48px;
-    font-weight: 800;
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 30% 20%, rgba(59,130,246,0.15), transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .hero .eyebrow {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold-light);
     margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: 64px;
+    font-weight: 900;
     line-height: 1.1;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
   }
 
-  .header .tagline {
-    font-size: 24px;
-    font-weight: 500;
+  .hero h1 em {
+    color: var(--gold-light);
+    font-style: italic;
+  }
+
+  .hero .subhead {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 40px;
     opacity: 0.95;
-    margin-bottom: 10px;
   }
 
-  .header .sub {
+  .hero .cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 18px 40px;
     font-size: 18px;
-    opacity: 0.85;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--blue-dark);
+    box-shadow: 0 4px 14px rgba(245,158,11,0.4);
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 6px 20px rgba(245,158,11,0.6);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+  }
+
+  .btn-secondary:hover {
+    background: rgba(255,255,255,0.1);
+  }
+
+  .stat-bar {
+    background: var(--red);
+    color: var(--white);
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .stat-bar strong {
+    font-weight: 800;
+    font-size: 22px;
+  }
+
+  .problem {
+    background: var(--gray-100);
+    padding: 80px 20px;
   }
 
   .container {
-    max-width: 1200px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 60px 20px;
   }
 
-  .intro {
+  .problem h2 {
+    font-size: 42px;
+    font-weight: 800;
     text-align: center;
-    margin-bottom: 60px;
-  }
-
-  .intro h2 {
-    font-size: 36px;
-    font-weight: 700;
     color: var(--blue-dark);
-    margin-bottom: 20px;
+    margin-bottom: 40px;
+    line-height: 1.2;
   }
 
-  .intro p {
-    font-size: 20px;
-    color: var(--gray-700);
-    max-width: 800px;
-    margin: 0 auto;
-  }
-
-  .cards {
+  .problem-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
-    margin-bottom: 60px;
+    margin-bottom: 40px;
   }
 
-  .card {
+  .problem-item {
     background: var(--white);
-    border: 2px solid var(--gray-100);
+    padding: 30px;
     border-radius: 12px;
-    padding: 40px 30px;
-    text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    border-left: 5px solid var(--red);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   }
 
-  .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 40px rgba(37,99,235,0.15);
-    border-color: var(--blue-light);
-  }
-
-  .card-icon {
-    font-size: 56px;
-    margin-bottom: 20px;
-  }
-
-  .card h3 {
-    font-size: 24px;
+  .problem-item h3 {
+    font-size: 20px;
     font-weight: 700;
     color: var(--blue-dark);
     margin-bottom: 12px;
   }
 
-  .card p {
+  .problem-item p {
     font-size: 16px;
-    color: var(--gray-700);
-    margin-bottom: 20px;
+    color: #4b5563;
+    line-height: 1.7;
   }
 
-  .card .btn {
-    display: inline-block;
-    background: var(--blue);
-    color: var(--white);
-    padding: 12px 28px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: background 0.2s ease;
-  }
-
-  .card .btn:hover {
-    background: var(--blue-light);
-  }
-
-  .value-prop {
-    background: var(--gray-100);
-    padding: 60px 20px;
-    text-align: center;
-  }
-
-  .value-prop h2 {
-    font-size: 36px;
-    font-weight: 700;
-    color: var(--blue-dark);
-    margin-bottom: 30px;
-  }
-
-  .benefits-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-    max-width: 1000px;
-    margin: 0 auto;
-  }
-
-  .benefit-item {
-    background: var(--white);
-    padding: 24px;
-    border-radius: 8px;
-    border-left: 4px solid var(--green);
-  }
-
-  .benefit-item h4 {
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--blue-dark);
-    margin-bottom: 8px;
-  }
-
-  .benefit-item p {
-    font-size: 15px;
-    color: var(--gray-700);
-  }
-
-  .cta-section {
-    background: linear-gradient(135deg, var(--blue), var(--blue-light));
-    color: var(--white);
+  .solution {
     padding: 80px 20px;
     text-align: center;
   }
 
-  .cta-section h2 {
-    font-size: 42px;
+  .solution h2 {
+    font-size: 48px;
     font-weight: 800;
+    color: var(--blue-dark);
     margin-bottom: 20px;
   }
 
-  .cta-section p {
-    font-size: 20px;
-    margin-bottom: 30px;
-    opacity: 0.95;
+  .solution .price {
+    font-size: 72px;
+    font-weight: 900;
+    color: var(--gold);
+    margin: 30px 0 10px;
   }
 
-  .cta-section .btn-large {
-    display: inline-block;
-    background: var(--white);
-    color: var(--blue);
-    padding: 18px 48px;
-    border-radius: 8px;
+  .solution .price-sub {
+    font-size: 20px;
+    color: #6b7280;
+    margin-bottom: 40px;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto 50px;
+  }
+
+  .feature-box {
+    background: var(--blue-dark);
+    color: var(--white);
+    padding: 32px 24px;
+    border-radius: 12px;
+    text-align: left;
+  }
+
+  .feature-box .icon {
+    font-size: 40px;
+    margin-bottom: 16px;
+  }
+
+  .feature-box h4 {
     font-size: 20px;
     font-weight: 700;
-    text-decoration: none;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 10px;
   }
 
-  .cta-section .btn-large:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  .feature-box p {
+    font-size: 15px;
+    opacity: 0.9;
+  }
+
+  .two-paths {
+    background: var(--blue-dark);
+    color: var(--white);
+    padding: 80px 20px;
+  }
+
+  .two-paths h2 {
+    font-size: 48px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .paths {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .path-card {
+    background: rgba(255,255,255,0.05);
+    padding: 50px 40px;
+    border-radius: 16px;
+    border: 2px solid rgba(255,255,255,0.1);
+  }
+
+  .path-card h3 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 24px;
+  }
+
+  .path-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+  }
+
+  .path-card li {
+    font-size: 17px;
+    margin-bottom: 16px;
+    padding-left: 32px;
+    position: relative;
+  }
+
+  .path-card li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    font-weight: 800;
+    color: var(--gold-light);
+    font-size: 20px;
+  }
+
+  .footer-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .footer-cta h2 {
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--blue-dark);
+    margin-bottom: 20px;
+  }
+
+  .footer-cta p {
+    font-size: 22px;
+    color: var(--blue-dark);
+    margin-bottom: 30px;
   }
 
   .footer {
@@ -218,110 +324,152 @@
     color: var(--white);
     padding: 40px 20px;
     text-align: center;
-  }
-
-  .footer p {
     font-size: 14px;
     opacity: 0.7;
   }
 
   @media (max-width: 768px) {
-    .header h1 { font-size: 36px; }
-    .header .tagline { font-size: 20px; }
-    .intro h2 { font-size: 28px; }
-    .value-prop h2 { font-size: 28px; }
-    .cta-section h2 { font-size: 32px; }
+    .hero h1 { font-size: 40px; }
+    .hero .subhead { font-size: 20px; }
+    .solution .price { font-size: 56px; }
+    .paths { grid-template-columns: 1fr; }
   }
 
 </style>
 </head>
 <body>
 
-<div class="header">
-  <h1>Benefits Perks Program</h1>
-  <div class="tagline">Comprehensive Business Benefits for Small Teams</div>
-  <div class="sub">Legal Protection · Telehealth · Identity Security · And More</div>
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">For Small Business Owners & Associations</div>
+    <h1>Stop Losing Employees to Companies<br>Who Can "Afford Better Benefits"</h1>
+    <div class="subhead">Now you can offer a benefits package that rivals Fortune 500 programs — <strong>without the Fortune 500 price tag.</strong></div>
+    <div class="cta-buttons">
+      <a href="#solution" class="btn btn-primary">See How It Works</a>
+      <a href="mailto:ken@telehealthperks.com" class="btn btn-secondary">Talk to Ken</a>
+    </div>
+  </div>
 </div>
 
-<div class="container">
-  
-  <div class="intro">
-    <h2>Affordable Benefits Your Team Actually Wants</h2>
-    <p>Give your employees real value without the enterprise price tag. Our comprehensive benefits program delivers legal protection, healthcare access, and financial security for just $39.95 per month.</p>
-  </div>
+<div class="stat-bar">
+  <strong>The hard truth:</strong> 68% of employees say they'd leave for better benefits — even if the salary was lower. (SHRM 2025)
+</div>
 
-  <div class="cards">
+<div class="problem">
+  <div class="container">
+    <h2>The Problem Every Small Business Owner Knows Too Well</h2>
+    <div class="problem-list">
+      
+      <div class="problem-item">
+        <h3>❌ "We Can't Compete"</h3>
+        <p>Your best people leave for larger companies who can afford comprehensive benefits packages you can't match.</p>
+      </div>
+
+      <div class="problem-item">
+        <h3>❌ "Healthcare Is Too Expensive"</h3>
+        <p>Traditional group health insurance costs $7,000-$15,000+ per employee per year. It's crushing small businesses.</p>
+      </div>
+
+      <div class="problem-item">
+        <h3>❌ "Employees Don't Feel Valued"</h3>
+        <p>Without benefits, employees see themselves as expendable — and they act like it.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="solution" id="solution">
+  <div class="container">
+    <h2>Here's What Changes Everything</h2>
+    <p style="font-size: 22px; color: #4b5563; max-width: 800px; margin: 0 auto 30px;">A comprehensive benefits program your employees will love — for a price your business can actually afford.</p>
     
-    <div class="card">
-      <div class="card-icon">🏢</div>
-      <h3>For Small Businesses</h3>
-      <p>Attract and retain great employees with benefits that matter — without the complexity or cost of traditional insurance.</p>
-      <a href="business.html" class="btn">Learn More</a>
+    <div class="price">$39.95</div>
+    <div class="price-sub">per employee, per month · No contracts · Cancel anytime</div>
+
+    <div class="features-grid">
+      
+      <div class="feature-box">
+        <div class="icon">⚖️</div>
+        <h4>Business Legal Plan</h4>
+        <p>Attorney consultations, document review, discounted rates</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">🏥</div>
+        <h4>24/7 Telehealth</h4>
+        <p>Unlimited doctor access for whole family</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">🔒</div>
+        <h4>Identity Theft Protection</h4>
+        <p>Dark web monitoring, credit alerts, restoration</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">📱</div>
+        <h4>Cell Phone Protection</h4>
+        <p>Coverage for damage, loss, theft</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">💊</div>
+        <h4>Prescription Savings</h4>
+        <p>Discounts at 66,000+ pharmacies</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">🛡️</div>
+        <h4>Plus 10 More Benefits</h4>
+        <p>Vision, dental, accidental death, and more</p>
+      </div>
+
     </div>
 
-    <div class="card">
-      <div class="card-icon">🤝</div>
-      <h3>For Associations</h3>
-      <p>Offer your members valuable benefits while generating recurring revenue for your organization.</p>
-      <a href="associations.html" class="btn">Learn More</a>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">📊</div>
-      <h3>See the Value</h3>
-      <p>Compare our benefits package to standalone services and see the savings instantly.</p>
-      <a href="comparison.html" class="btn">View Comparison</a>
-    </div>
-
+    <a href="mailto:ken@telehealthperks.com" class="btn btn-primary" style="font-size: 20px; padding: 20px 50px;">Get Started Today</a>
   </div>
-
 </div>
 
-<div class="value-prop">
-  <h2>What's Included for $39.95/Month</h2>
-  <div class="benefits-grid">
+<div class="two-paths">
+  <h2>Two Ways to Use This Program</h2>
+  <div class="paths">
     
-    <div class="benefit-item">
-      <h4>⚖️ Business Legal Plan</h4>
-      <p>Attorney consultations, document review, discounted hourly rates</p>
+    <div class="path-card">
+      <h3>🏢 For Small Businesses</h3>
+      <ul>
+        <li>Offer benefits that attract and retain top talent</li>
+        <li>Show employees you value them</li>
+        <li>Compete with larger companies</li>
+        <li>No minimum employee count</li>
+        <li>Simple enrollment process</li>
+      </ul>
+      <a href="business.html" class="btn btn-primary">Learn More for Business</a>
     </div>
 
-    <div class="benefit-item">
-      <h4>🏥 24/7 Telehealth Access</h4>
-      <p>Unlimited doctor visits for whole family</p>
-    </div>
-
-    <div class="benefit-item">
-      <h4>🔒 Identity Theft Protection</h4>
-      <p>Monitoring, alerts, and restoration services</p>
-    </div>
-
-    <div class="benefit-item">
-      <h4>📱 Cell Phone Protection</h4>
-      <p>Coverage for damage, loss, and theft</p>
-    </div>
-
-    <div class="benefit-item">
-      <h4>🛡️ Dark Web Monitoring</h4>
-      <p>Continuous scanning for compromised data</p>
-    </div>
-
-    <div class="benefit-item">
-      <h4>💊 Prescription Savings</h4>
-      <p>Discounts at 66,000+ pharmacies</p>
+    <div class="path-card">
+      <h3>🤝 For Associations</h3>
+      <ul>
+        <li>Add value for your members</li>
+        <li>Generate $3/month recurring revenue per member</li>
+        <li>Zero cost to your organization</li>
+        <li>Zero admin burden</li>
+        <li>We handle everything</li>
+      </ul>
+      <a href="associations.html" class="btn btn-primary">Learn More for Associations</a>
     </div>
 
   </div>
 </div>
 
-<div class="cta-section">
-  <h2>Ready to Offer Better Benefits?</h2>
-  <p>Let's talk about how the Benefits Perks Program can work for your business or association.</p>
-  <a href="mailto:ken@telehealthperks.com" class="btn-large">Get Started Today</a>
+<div class="footer-cta">
+  <h2>Ready to Stop Losing Your Best People?</h2>
+  <p>Let's talk about how this program works for your business or association.</p>
+  <a href="mailto:ken@telehealthperks.com" class="btn btn-primary" style="font-size: 20px; padding: 20px 50px;">Contact Ken Today</a>
 </div>
 
 <div class="footer">
-  <p>© 2026 Benefits Perks Program · Powered by Allutional</p>
+  <p>© 2026 Benefits Perks Program · Powered by Allutional · Charleston, SC</p>
 </div>
 
 </body>
